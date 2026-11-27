@@ -1,0 +1,99 @@
+1
+00:00:03,212 --> 00:00:07,007
+Winter light through a cathedral rose window shows every crack in the
+
+2
+00:00:07,007 --> 00:00:10,472
+glass — and Rose Window does the same for your audit programme.
+
+3
+00:00:11,519 --> 00:00:14,361
+Each of the six petals is a control domain,
+
+4
+00:00:14,361 --> 00:00:17,269
+and every pane is a control sized by weight.
+
+5
+00:00:18,081 --> 00:00:22,844
+Fresh, clean controls glow amber-gold; stale evidence turns
+
+6
+00:00:22,844 --> 00:00:27,041
+dusty, and an un-retested exception cracks the pane.
+
+7
+00:00:27,846 --> 00:00:32,245
+Switching to the Freshness lens isolates controls whose evidence
+
+8
+00:00:32,245 --> 00:00:35,476
+has aged past 1.25 times their testing cadence.
+
+9
+00:00:36,286 --> 00:00:40,473
+In Today, ACC-02 is capped at 60 percent because its latest
+
+10
+00:00:40,473 --> 00:00:44,306
+test had an exception and has not been retested clean.
+
+11
+00:00:45,110 --> 00:00:49,333
+Scrubbing the slider forward 24 days to fieldwork dims the
+
+12
+00:00:49,333 --> 00:00:53,120
+glass and shrinks the light pool on the stone floor.
+
+13
+00:00:53,932 --> 00:00:58,188
+On the Glazier’s bench, owners log append-only
+
+14
+00:00:58,188 --> 00:01:01,982
+evidence or import test results from CSV.
+
+15
+00:01:02,783 --> 00:01:05,785
+Logging a clean retest of 25 items for
+
+16
+00:01:05,785 --> 00:01:09,813
+ACC-02 immediately lifts the 60 percent retest cap.
+
+17
+00:01:10,614 --> 00:01:14,259
+Sunlight lists every control that needs fresh evidence
+
+18
+00:01:14,259 --> 00:01:17,094
+before fieldwork to stay above 80 percent.
+
+19
+00:01:17,904 --> 00:01:20,015
+The Light table lets you test a
+
+20
+00:01:20,015 --> 00:01:24,034
+hypothetical clean sample before scheduling fieldwork prep.
+
+21
+00:01:24,843 --> 00:01:28,823
+And Cartoon prints a one-page readiness summary for the audit committee.
+
+22
+00:01:29,624 --> 00:01:33,676
+Every formula is transparent: Jeffreys 80th percentile,
+
+23
+00:01:33,676 --> 00:01:38,464
+hypergeometric pass probability, and strict control-only scoring.
+
+24
+00:01:39,265 --> 00:01:42,700
+Rose Window turns audit readiness from a hopeful
+
+25
+00:01:42,700 --> 00:01:45,705
+checklist into an honest picture of light.
